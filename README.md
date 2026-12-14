@@ -9,5 +9,5 @@
 
 1. Clone the repository and enter the project folder:
    ```bash
-   git clone <your-repo-url>
+   git clone [https://github.com/TamirisKashay/wt2_1assig_tamiriskashay.git](https://github.com/TamirisKashay/wt2_1assig_tamiriskashay.git)
    cd wt2_1assig_tamiriskashay
