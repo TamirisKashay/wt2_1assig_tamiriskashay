@@ -1,0 +1,14 @@
+{
+  "name": "wt2-5-kashay",
+  "version": "1.0.0",
+  "description": "Web Technologies 2 (Back End) - Assignment 1: Event Ticketing Calculator",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {},
+  "author": "Tamiris Kashay"
+}
