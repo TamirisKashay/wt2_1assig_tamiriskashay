@@ -84,6 +84,22 @@ Copy `.env.example` to `.env` if you want to customize settings such as `PORT` (
 
 ![About page](docs/about.png)
 
+### Postman — Calculate (200 OK)
+
+![Postman Calculate](docs/postman-calculate.png)
+
+### Postman — Validation Error (400)
+
+![Postman Error 400](docs/postman-error-400.png)
+
+### Postman — History (GET /api/history)
+
+![Postman History](docs/postman-history.png)
+
+### Postman — DELETE (DELETE /api/history)
+
+![Postman DELETE](docs/postman-delete.png)
+
 ## Architecture & Notes
 
 - **Modular structure:** business logic is separated into `lib/calculator.js`, `lib/validate.js`, `lib/http-utils.js`, and `lib/storage.js`, with HTTP routing in `server.js`, UI templates/styles in `public/`, and unit tests in `tests/calculator.test.js`.
