@@ -1,0 +1,98 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111101",
+    "title": "Astana Tech Meetup: Node.js & Cloud",
+    "category": "conference",
+    "startsAt": "2027-02-15T18:00",
+    "city": "Astana",
+    "venue": "Astana Hub Event Hall (Organizer: Tamiris Kashay, ID: 255870)",
+    "price": 0,
+    "capacity": 150,
+    "createdAt": "2026-12-18T10:00:00.000Z",
+    "updatedAt": "2026-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111102",
+    "title": "Dimash Qudaibergen Live Concert",
+    "category": "concert",
+    "startsAt": "2027-03-10T19:30",
+    "city": "Astana",
+    "venue": "Astana Arena",
+    "price": 18000,
+    "capacity": 5000,
+    "createdAt": "2026-12-18T10:05:00.000Z",
+    "updatedAt": "2026-12-18T10:05:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111103",
+    "title": "Backend Architecture Workshop",
+    "category": "workshop",
+    "startsAt": "2027-01-25T14:00",
+    "city": "Astana",
+    "venue": "AITU Campus, Room C1.1.234",
+    "price": 5000,
+    "capacity": 40,
+    "createdAt": "2026-12-18T10:10:00.000Z",
+    "updatedAt": "2026-12-18T10:10:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111104",
+    "title": "Almaty Jazz Evening",
+    "category": "concert",
+    "startsAt": "2027-02-20T20:00",
+    "city": "Almaty",
+    "venue": "EverJazz Club",
+    "price": 7500,
+    "capacity": 120,
+    "createdAt": "2026-12-18T10:15:00.000Z",
+    "updatedAt": "2026-12-18T10:15:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111105",
+    "title": "Swan Lake Ballet",
+    "category": "theater",
+    "startsAt": "2027-03-05T19:00",
+    "city": "Astana",
+    "venue": "Astana Opera",
+    "price": 12000,
+    "capacity": 1200,
+    "createdAt": "2026-12-18T10:20:00.000Z",
+    "updatedAt": "2026-12-18T10:20:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111106",
+    "title": "FC Astana vs FC Kairat",
+    "category": "sports",
+    "startsAt": "2027-04-02T17:00",
+    "city": "Astana",
+    "venue": "Astana Arena",
+    "price": 4500,
+    "capacity": 3000,
+    "createdAt": "2026-12-18T10:25:00.000Z",
+    "updatedAt": "2026-12-18T10:25:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111107",
+    "title": "Digital Art & Design Expo",
+    "category": "exhibition",
+    "startsAt": "2027-02-01T11:00",
+    "city": "Almaty",
+    "venue": "Kasteyev Museum",
+    "price": 2500,
+    "capacity": 200,
+    "createdAt": "2026-12-18T10:30:00.000Z",
+    "updatedAt": "2026-12-18T10:30:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111108",
+    "title": "AI & Data Science Summit",
+    "category": "conference",
+    "startsAt": "2027-04-18T09:30",
+    "city": "Almaty",
+    "venue": "Rixos Almaty Ballroom",
+    "price": 25000,
+    "capacity": 500,
+    "createdAt": "2026-12-18T10:35:00.000Z",
+    "updatedAt": "2026-12-18T10:35:00.000Z"
+  }
+]
